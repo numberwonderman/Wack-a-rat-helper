@@ -6,6 +6,9 @@ see the rest of the story.
 
 It watches the screen, spots each rat, and presses the matching number key.
 
+**This is meant for accessibility in single-player games. It is not meant for
+cheating, and please don't use it or adapt it for online or multiplayer games.**
+
 ## The story
 
 Wak-A-Rat shows you 40 rats, and you need to hit 20. Each rat is up for only
@@ -79,8 +82,11 @@ Some laptops need **Fn** held down with these keys.
 
 - It doesn't win every time. If you lose a round, play another.
 - It has only been tried on one laptop, with the ScummVM version of the game.
-- It's for this single-player game. Please don't use tools like this in online
-  games.
 
 This is a fan project. It isn't connected to the makers of Sam & Max, and it
 contains no game files.
+
+## License
+
+[MIT](LICENSE). You can use, change and share this, as long as you keep the
+copyright notice. It comes as is, with no warranty.
